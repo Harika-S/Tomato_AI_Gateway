@@ -1,0 +1,26 @@
+# secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.coverage
+htmlcov/
+dist/
+build/
+
+# editors / OS
+.vscode/
+.idea/
+.DS_Store
+
+# local databases
+*.db
+*.sqlite3

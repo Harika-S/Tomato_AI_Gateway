@@ -1,0 +1,14 @@
+# Never bake secrets, local state or dev-only files into the image.
+.git
+.github
+.env
+.env.*
+!.env.example
+.venv
+__pycache__
+*.pyc
+.pytest_cache
+tests
+docs
+*.md
+docker-compose.yml
